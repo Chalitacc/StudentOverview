@@ -1,0 +1,28 @@
+:root {
+  /* fonts */
+  --font-size-small: 0.5rem;
+  --font-size-medium: 1.5rem;
+  --font-size-large: 2rem;
+  --font-size-xl: 4rem;
+
+  /* border radius */
+  --border-radius-x-small: 0.5rem;
+  --border-radius-small: 1rem;
+  --border-radius-medium: 2rem;
+  --border-radius-large: 3rem;
+  --border-radius-xl: 5rem;
+
+  /* Spacing */
+  --spacing-x-small: 0.5rem;
+  --spacing-small: 1rem;
+  --spacing-medium: 2rem;
+  --spacing-large: 3rem;
+  --spacing-xl: 5rem;
+
+  /*Color*/
+  --header-color: #fbee02;
+  --hover-color: #fbee02;
+  --background-color: #fbee02;
+  --main-background-color: white;
+  --button-color: black;
+}

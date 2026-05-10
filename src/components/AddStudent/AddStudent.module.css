@@ -1,0 +1,33 @@
+.addStudentContainer {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  height: auto;
+  gap: var(--spacing-medium);
+}
+
+.formContainer {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: var(--spacing-medium);
+}
+
+.inputContainer {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: var(--spacing-medium);
+}
+
+.submitButton {
+  height: 30px;
+  background-color: var(--button-color);
+  color: white;
+  border-radius: var(--border-radius-small);
+}
+
+.submitButton:hover {
+  background-color: var(--hover-color);
+  color: black;
+}

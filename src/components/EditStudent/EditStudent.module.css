@@ -1,0 +1,33 @@
+.editForm {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-medium);
+}
+.inputContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--spacing-medium);
+}
+
+label {
+  padding-right: var(--spacing-x-small);
+}
+
+input {
+  padding-left: 0.1rem;
+  height: 25px;
+}
+
+.saveButton {
+  height: 30px;
+  border-radius: var(--border-radius-small);
+  background-color: var(--button-color);
+  color: white;
+  border-radius: var(--border-radius-small);
+}
+.saveButton:hover {
+  background-color: var(--hover-color);
+  color: black;
+}
